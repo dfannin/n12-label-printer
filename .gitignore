@@ -1,0 +1,22 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated preview images (keep README images under images/)
+*.png
+!images/*.png
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+*~
+
+# Local-only overrides and notes
+.env
+GEMINI.md

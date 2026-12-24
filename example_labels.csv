@@ -1,0 +1,7 @@
+type,value,spec,footprint,qr,copies,printed
+resistor,Resistors,THT,,,1,
+capacitor,Capacitors,Ceramic,THT,,1,
+polarized_cap,Capacitors,Electrolytic,THT,,1,
+zener,Diodes,Zener TVS Silicon,THT,,1,
+transistor,Transistors,THT,,,1,
+connector,Connectors,Headers & Wires,,,1,
